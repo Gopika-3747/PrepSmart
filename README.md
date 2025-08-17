@@ -25,14 +25,12 @@ An intelligent web application that automatically generates comprehensive interv
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd second
+   cd PrepSmart
    ```
 
 2. **Create and activate virtual environment**
    ```bash
    python -m venv venv
-   
-   # On Windows
    venv\Scripts\activate
    ```
 
@@ -44,7 +42,7 @@ An intelligent web application that automatically generates comprehensive interv
 4. **Set up environment variables**
    Create a `.env` file in the project root:
    ```env
-   GEMINI_API_KEY=your_gemini_api_key_here
+   GEMINI_API_KEY=your_api_key
    ```
 
 

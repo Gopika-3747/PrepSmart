@@ -83,22 +83,6 @@ second/
 └── README.md           # This file
 ```
 
-## 🎯 Use Cases
-
-- **Job Seekers**: Prepare for company interviews with insider knowledge
-- **Career Changers**: Understand company culture before applying
-- **Students**: Research companies for internships and entry-level positions
-- **Recruiters**: Prepare candidates with company-specific information
-- **Career Coaches**: Provide clients with comprehensive company research
-
-## 💡 Why This Tool?
-
-- **Save Hours**: No more manual research across multiple company pages
-- **Stay Competitive**: Get insights that other candidates might miss
-- **Ask Better Questions**: Impress interviewers with informed questions
-- **Culture Fit**: Understand if the company aligns with your values
-- **Salary Negotiation**: Gather information about compensation and benefits
-
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).

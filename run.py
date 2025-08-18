@@ -122,6 +122,10 @@ def stream_interview_prep(company_name,url):
         response += chunk.choices[0].delta.content or ''
         response = response.replace("```","").replace("markdown","")
         placeholder.markdown(response)
+    with open ("PrepFile.md","w",encoding='utf-8') as f:
+        f.write(response)
+        print("Markdown Interview Preparation content saved")
+
 
 def main():
     st.title("Company Interview Prep Generator")
